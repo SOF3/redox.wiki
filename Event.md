@@ -1,0 +1,1 @@
+An event is a data message describing something that happened at an instant. An event can be created by a [[node]] or by [[Central]] directly.
